@@ -1,0 +1,4 @@
+2026-12-21T08:12:04Z INFO auth_service user=analyst01 action=login status=SUCCESS src_ip=192.0.2.15
+2026-12-21T08:14:22Z WARN auth_service user=admin action=login status=FAILED src_ip=198.51.100.42
+2026-12-21T08:14:25Z WARN auth_service user=admin action=login status=FAILED src_ip=198.51.100.42
+2026-12-21T08:15:01Z INFO file_gateway user=analyst01 action=export file=quarterly_audit.csv bytes=14288

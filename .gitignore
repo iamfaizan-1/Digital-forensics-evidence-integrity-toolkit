@@ -1,0 +1,27 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated forensic case data and reports (keep directories via .gitkeep)
+data/cases/*
+!data/cases/.gitkeep
+data/reports/*
+!data/reports/.gitkeep
+
+# Temporary test outputs
+.pytest_cache/
+htmlcov/
+.coverage

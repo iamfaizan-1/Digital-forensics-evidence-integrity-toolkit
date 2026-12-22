@@ -1,0 +1,2 @@
+This is intentionally plain UTF-8 text saved with a .jpg extension.
+The file type identifier module should flag an extension mismatch anomaly.
