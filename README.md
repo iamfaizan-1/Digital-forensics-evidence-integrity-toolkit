@@ -2,7 +2,10 @@
 
 A modular, read-only cybersecurity and digital forensics dashboard built with **Python**, **Streamlit**, **`hashlib` (SHA-256)**, **`pathlib`/`os`**, and **JSON/CSV** reporting.
 
----
+## Live Demo
+Try the application here: https://dfir-integrity-toolkit.streamlit.app/
+## Project
+Digital Forensics and Evidence Integrity Toolkit built with Python and Streamlit.
 
 ## Key Forensic Safeguards
 
